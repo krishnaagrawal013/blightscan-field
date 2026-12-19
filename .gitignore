@@ -1,0 +1,44 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# data, models and uploads (large; the leaf data is downloaded from Mendeley, not stored here)
+/data/
+/models/
+/kaggle_upload/
+real_tests/
+*.pt
+*.pth
+*.onnx
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# only the .md files in results/ are kept
+/results/*
+!/results/*.md
+
+# secrets and local settings
+.env
+.env.*
+*.key
+*.pem
+*.ppk
+.aws/
+credentials*
+kaggle.json
+.streamlit/secrets.toml
+.claude/
+*.log
+
+# editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# private working log; README.md is the public description
+NOTES.md

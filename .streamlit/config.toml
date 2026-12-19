@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#14532d"
+backgroundColor = "#faf7f0"
+secondaryBackgroundColor = "#f1ede2"
+textColor = "#17261d"
+baseFontSize = 17
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 10   # MB, the backend's limit
+
+[browser]
+gatherUsageStats = false

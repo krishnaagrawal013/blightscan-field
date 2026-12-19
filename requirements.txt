@@ -1,0 +1,15 @@
+torch
+torchvision
+timm
+scikit-learn
+pandas
+matplotlib
+imagehash
+pillow
+fastapi==0.168.3
+uvicorn[standard]==0.58.0
+python-multipart==0.0.37
+streamlit==1.68.0
+streamlit-searchbox==0.1.24
+requests==2.34.2
+httpx==0.29.0
