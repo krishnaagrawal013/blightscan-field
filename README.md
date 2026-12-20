@@ -1,4 +1,4 @@
-﻿# BlightScan-Field
+# BlightScan-Field
 
 A potato farmer photographs a leaf and picks their village or town. BlightScan-Field says whether it looks like early blight, late blight or a healthy leaf, combines that with the next 3 days of weather, and gives a spray decision (spray now, spray soon, monitor or no action) with a suggested spraying window. Built for AWS Winter Hacks 2026.
 
@@ -97,14 +97,16 @@ docker build -t blightscan .
 ```
 
 ```powershell
-docker run -d --name blightscan --restart unless-stopped -e MODEL_BUCKET=your-bucket -e MODEL_PREFIX=your/folder -p 80:8501 blightscan
+docker run -d --name blightscan --restart unless-stopped -e MODEL_BUCKET=your-bucket -e MODEL_PREFIX=your/folder -e AWS_DEFAULT_REGION=your-region -p 80:8501 blightscan
 ```
+
+`your-region` is the bucket's region, for example `ap-south-1`.
 
 ```powershell
 docker logs -f blightscan
 ```
 
-On EC2 the credentials come from the instance's IAM role (`s3:GetObject` on the two files). If the log says "Unable to locate credentials", set the instance's metadata response hop limit to 2.
+On EC2 the credentials come from the instance's IAM role: read access (`s3:GetObject`, `s3:ListBucket`) limited to the model folder of that bucket. If the log says "Unable to locate credentials", set the instance's metadata response hop limit to 2.
 
 ## Credits and licences
 
