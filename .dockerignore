@@ -1,0 +1,16 @@
+.git
+.venv
+data
+models
+kaggle_upload
+real_tests
+tests
+results
+**/__pycache__
+
+# never put secrets into the image
+.env
+.env.*
+**/*.key
+**/*.pem
+.streamlit/secrets.toml
